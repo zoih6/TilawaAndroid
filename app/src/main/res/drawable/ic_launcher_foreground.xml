@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open Mushaf Book & Golden Sound Wave -->
+    <path
+        android:fillColor="#F9FCF9"
+        android:pathData="M28,36 C36,34 45,36 54,42 C63,36 72,34 80,36 L80,72 C72,70 63,72 54,78 C45,72 36,70 28,72 Z" />
+    <path
+        android:fillColor="#1B5E4A"
+        android:pathData="M53,42 L55,42 L55,78 L53,78 Z" />
+    <path
+        android:fillColor="#E0A92B"
+        android:pathData="M54,23 A4,4 0 1,1 54,31 A4,4 0 1,1 54,23 Z" />
+    <path
+        android:strokeColor="#E0A92B"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M43,27 C46,22 62,22 65,27" />
+</vector>
